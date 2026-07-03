@@ -1,0 +1,19 @@
+cabal-version:      3.0
+name:               lambda-red-graph
+version:            0.1.0.0
+license:            MIT
+license-file:       LICENSE
+author:             Salomakhin Timur
+maintainer:         mp2720@proton.me
+build-type:         Simple
+
+common warnings
+    ghc-options: -Wall
+
+executable lambda-red-graph
+    import:           warnings
+    main-is:          Main.hs
+    other-modules:    Parser.Combinators Parser.Char Lambda Reduct Graphviz Abbrev
+    build-depends:    base ^>=4.18.3.0
+    hs-source-dirs:   app
+    default-language: Haskell2010

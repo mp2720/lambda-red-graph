@@ -1,0 +1,6 @@
+CS   = /a./fx.f(afx)
+CAdd = /ab./fx.af(bfx)
+CMul = /ab./f.a(bf)
+CExp = /ab.ba
+
+`CMul``C1`(`CAdd``C3``C1`)
